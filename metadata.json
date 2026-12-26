@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT 365 — The Year of Technical Independence",
+  "description": "Local-first desktop-ready productivity, evidence verification, DSA, academics, open-source, project engineering, and Student Leadership Council accountability ecosystem for Ajay Pradeep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
